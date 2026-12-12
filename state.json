@@ -78,12 +78,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-11T16:41:37Z",
+   "newest": "2026-12-12T11:48:35Z",
    "seen": [
-    "f0b3319bef62",
-    "8c37ef3c2776",
-    "119c79e2a817",
-    "f9828b77234b",
     "5adf36e942de",
     "1ef65dbe395d",
     "e5f38235f326",
@@ -279,7 +275,11 @@
     "b3ddc07874c3",
     "890cda0046bc",
     "84420e3b9d5b",
-    "ebb69547bdd2"
+    "ebb69547bdd2",
+    "d304b035c868",
+    "a998381d83f7",
+    "9fa454409913",
+    "eb9f99f2e292"
    ]
   },
   "https://github.blog/feed/": {
@@ -332,7 +332,7 @@
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
-   "newest": "2026-12-09T19:55:27Z",
+   "newest": "2026-12-12T10:24:11Z",
    "seen": [
     "5af1b62e192c",
     "c1ae59dd25d5",
@@ -360,7 +360,9 @@
     "08fd3a4c104b",
     "aac63e751b23",
     "22a1fae94bb5",
-    "ee32741c4921"
+    "ee32741c4921",
+    "ae69598c6417",
+    "a32860e51624"
    ]
   },
   "https://github.com/addyosmani/agent-skills/releases.atom": {
@@ -592,7 +594,7 @@
    ]
   },
   "https://github.com/mksglu/context-mode/releases.atom": {
-   "newest": "2026-12-11T20:19:33Z",
+   "newest": "2026-12-12T17:44:27Z",
    "seen": [
     "483f70c33d9f",
     "e4d393f360f4",
@@ -672,7 +674,9 @@
     "041e36c3f34d",
     "e5927e166895",
     "3d5dbd3474dc",
-    "e77b7f976777"
+    "e77b7f976777",
+    "121b3316aa70",
+    "dc5671eb03d3"
    ]
   },
   "https://github.com/ollama/ollama/releases.atom": {
@@ -1072,17 +1076,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-11T20:17:24Z",
+   "newest": "2026-12-12T10:14:16Z",
    "seen": [
-    "998077af1569",
-    "ec3e7c1475ec",
-    "13b9be6458ec",
-    "245bb93c303a",
-    "8415bce77abc",
-    "f12886ce3e89",
-    "7218ec1006de",
-    "8e960e9e50a0",
-    "dad7659d2caa",
     "b3ccf70de18a",
     "c2ad59601d2e",
     "4141a993eba3",
@@ -1273,7 +1268,16 @@
     "24f66e3175bd",
     "7b9f7fa4fab2",
     "36c0ececb563",
-    "6891bffeb60e"
+    "6891bffeb60e",
+    "e2bb0f79ae06",
+    "76cf2a922ea1",
+    "8d4a79ce756e",
+    "82aaee899c5a",
+    "cc15fd0618eb",
+    "33a69a5dbefc",
+    "05c34e7e8cea",
+    "8535d002f4d2",
+    "5653004e0cdc"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -1658,7 +1662,7 @@
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
-   "newest": "2026-12-11T05:00:00Z",
+   "newest": "2026-12-12T05:00:00Z",
    "seen": [
     "3b6eb8d373ba",
     "ffa7ffe831d2",
@@ -2273,11 +2277,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-11T20:16:48Z",
+   "newest": "2026-12-12T17:50:56Z",
    "seen": [
-    "7cc3b724b66a",
-    "75044bab3e73",
-    "c5e7bc1c4238",
     "1977168802e4",
     "3797ecb529a5",
     "df29d71aedcb",
@@ -2474,7 +2475,10 @@
     "77674185e21a",
     "3e6a960f865f",
     "30ed5b6cb3a6",
-    "4de1312a6e4e"
+    "4de1312a6e4e",
+    "45b7d51f5c3c",
+    "eb2a7f886e20",
+    "d39a5d4bbfae"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
@@ -2516,10 +2520,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-11T23:13:05Z",
+   "newest": "2026-12-12T17:24:57Z",
    "seen": [
-    "d26796f2d1f2",
-    "7534584bd8ef",
     "c3832ab201d6",
     "50aa6159f106",
     "1cb939cc183a",
@@ -2717,7 +2719,9 @@
     "8c07ac638ec4",
     "086aa88d5126",
     "c7468f6a3c36",
-    "26f3aa52b015"
+    "26f3aa52b015",
+    "25629edb03aa",
+    "66c3d611f0de"
    ]
   }
  }
