@@ -594,7 +594,7 @@
    ]
   },
   "https://github.com/mksglu/context-mode/releases.atom": {
-   "newest": "2026-12-12T21:53:57Z",
+   "newest": "2026-12-13T21:39:42Z",
    "seen": [
     "483f70c33d9f",
     "e4d393f360f4",
@@ -677,7 +677,10 @@
     "e77b7f976777",
     "121b3316aa70",
     "dc5671eb03d3",
-    "90617f0e1e27"
+    "90617f0e1e27",
+    "d82d71d5f749",
+    "fdfe597801cd",
+    "767ab70e2a4f"
    ]
   },
   "https://github.com/ollama/ollama/releases.atom": {
@@ -781,10 +784,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "cf628739f15d",
-    "9652b6817ffd",
-    "a00aa00b1380",
-    "7d824c7d4237",
     "20c26af36c15",
     "fea701770060",
     "95e395b5ff0a",
@@ -980,11 +979,15 @@
     "f94675b97520",
     "5417d296e1f2",
     "2d5d1b168675",
-    "4639022bfee2"
+    "4639022bfee2",
+    "c69c32e61ded",
+    "d8d583802f96",
+    "5e716813f0d7",
+    "4ca5acd1efbf"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-12T23:48:22Z",
+   "newest": "2026-12-13T21:38:42Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1076,18 +1079,13 @@
     "fc4b2cc67f6a",
     "e2315ee4c26b",
     "1f599e6cab3b",
-    "3fe16a0f2fce"
+    "3fe16a0f2fce",
+    "5787606591b0"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-12T22:48:46Z",
+   "newest": "2026-12-13T19:39:58Z",
    "seen": [
-    "a43841b0fc99",
-    "79d3fb59e49b",
-    "d136c62c7f61",
-    "ae5325f95305",
-    "a1fc43361b3e",
-    "bbef1e94d167",
     "9b0ba73bca74",
     "3e6b13f898f6",
     "e678b565455a",
@@ -1281,7 +1279,13 @@
     "ef7f20b21138",
     "0991c990ed0f",
     "4cc73aa08e1c",
-    "61d706da1933"
+    "61d706da1933",
+    "70ad3ee8a18c",
+    "d9f55bf9074b",
+    "3da40e4038c6",
+    "5e8f795bc6cf",
+    "2655047f01a4",
+    "f44a15c2892c"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -2281,9 +2285,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-12T17:50:56Z",
+   "newest": "2026-12-13T15:26:13Z",
    "seen": [
-    "1977168802e4",
     "3797ecb529a5",
     "df29d71aedcb",
     "c5e24a06d395",
@@ -2482,7 +2485,8 @@
     "4de1312a6e4e",
     "45b7d51f5c3c",
     "eb2a7f886e20",
-    "d39a5d4bbfae"
+    "d39a5d4bbfae",
+    "ee9febba20f1"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
