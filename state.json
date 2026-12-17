@@ -83,16 +83,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-17T08:47:35Z",
+   "newest": "2026-12-17T18:55:47Z",
    "seen": [
-    "b6dced9e8be0",
-    "d9e0b261f408",
-    "f80afcc47857",
-    "9dbbebdeb6a3",
-    "6cc616c5c6e7",
-    "a3eac34b29cf",
-    "9da47b8efcbb",
-    "16765aea3bd9",
     "761885e6c02d",
     "0ad755f2681c",
     "0be8ff22df4a",
@@ -284,7 +276,15 @@
     "13cb8a387c28",
     "f999c1ba40bf",
     "7829509fb294",
-    "7852360d63cf"
+    "7852360d63cf",
+    "ec7ab52d85d4",
+    "09daa46bdf04",
+    "f0b359787748",
+    "7df030751b5e",
+    "f585c5791cb6",
+    "d5942b39bff0",
+    "a82e564db209",
+    "dc804eb1f524"
    ]
   },
   "https://github.blog/feed/": {
@@ -395,7 +395,7 @@
    ]
   },
   "https://github.com/anthropics/claude-code/releases.atom": {
-   "newest": "2026-12-16T23:15:14Z",
+   "newest": "2026-12-17T18:35:15Z",
    "seen": [
     "e630e4025c88",
     "b0ee8db96d1f",
@@ -448,7 +448,8 @@
     "528bc4edaf11",
     "ec8b4b9ef15f",
     "52fdc557eeac",
-    "0c7d317f6657"
+    "0c7d317f6657",
+    "094dcfd5072c"
    ]
   },
   "https://github.com/anthropics/skills/commits/main.atom": {
@@ -1118,14 +1119,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-17T00:04:32Z",
+   "newest": "2026-12-17T16:45:43Z",
    "seen": [
-    "e779a0f62e01",
-    "2d39559f7a0a",
-    "6652f09148e5",
-    "44bbc760a530",
-    "4b776a977750",
-    "3fc1002865a7",
     "1c6bacdd7694",
     "5ec3d9f46398",
     "ddd811c71ac1",
@@ -1319,11 +1314,17 @@
     "4931e72300de",
     "6671d0a47efb",
     "3d0c313841b4",
-    "42239cab14ad"
+    "42239cab14ad",
+    "59a119721799",
+    "5305cc29dec7",
+    "2dca75d021ad",
+    "256e8c607669",
+    "fcdb51b1ee82",
+    "0cf8366ff0a9"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
-   "newest": "2026-12-16T12:20:44Z",
+   "newest": "2026-12-17T19:24:18Z",
    "seen": [
     "8ff67d77127c",
     "9101339b1ac2",
@@ -1476,7 +1477,11 @@
     "ba2aeecae33d",
     "0eed3d618a97",
     "f258e33b5eb5",
-    "19e31c1d63ba"
+    "19e31c1d63ba",
+    "824bc9422260",
+    "2521eacaea28",
+    "f4110be563fa",
+    "826ff95d406e"
    ]
   },
   "https://krebsonsecurity.com/feed/": {
@@ -1507,9 +1512,8 @@
    ]
   },
   "https://openai.com/news/rss.xml": {
-   "newest": "2026-12-17T00:00:00Z",
+   "newest": "2026-12-17T17:00:00Z",
    "seen": [
-    "a97398f76ee5",
     "8e206c4d9ed6",
     "3cbec84de8bf",
     "78ad53815846",
@@ -1708,7 +1712,8 @@
     "3234257a61f6",
     "4c652b419848",
     "bab42aca1526",
-    "3bf7f4bcfffb"
+    "3bf7f4bcfffb",
+    "7379159793ef"
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
@@ -2327,18 +2332,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-17T01:34:34Z",
+   "newest": "2026-12-17T19:24:00Z",
    "seen": [
-    "adb18ca6aea0",
-    "5f76ac4f7ca9",
-    "0bc0f9692115",
-    "6c270107d398",
-    "3bc6f96dec95",
-    "00f16364aca5",
-    "7bb089ac45e5",
-    "bd8fc6246012",
-    "5d8223f882df",
-    "a3b682ce2592",
     "97df8d954787",
     "63da0c2dc091",
     "70f66acc3de7",
@@ -2528,7 +2523,17 @@
     "15568c30b142",
     "0e570f4b2e8a",
     "fe64bcefc279",
-    "25817a02b56c"
+    "25817a02b56c",
+    "94b0f5e33b2f",
+    "f5301bb035a0",
+    "d38ef773975d",
+    "6183de788c54",
+    "4c83a0ad4a3d",
+    "0a2deefea720",
+    "9620e9e43540",
+    "4c405e0a3b38",
+    "099115c88672",
+    "2dd4c3192c33"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
@@ -2572,12 +2577,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-16T18:30:00Z",
+   "newest": "2026-12-17T18:53:08Z",
    "seen": [
-    "71ae339c2117",
-    "01e7bae77e42",
-    "ea1fad2cd2a3",
-    "dff478c80d9b",
     "90a44d2caebe",
     "a30a0cb2a2e6",
     "e769c848db00",
@@ -2773,7 +2774,11 @@
     "163f8d0fdd97",
     "d0439f0a3122",
     "f7a1b61d4e8b",
-    "28c5c4e3dbff"
+    "28c5c4e3dbff",
+    "8af85e90a349",
+    "49d867b9dd09",
+    "ca82896f7f05",
+    "fa0a18ecb95f"
    ]
   }
  }
