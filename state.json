@@ -341,7 +341,7 @@
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
-   "newest": "2026-12-15T15:24:30Z",
+   "newest": "2026-12-19T00:04:12Z",
    "seen": [
     "5af1b62e192c",
     "c1ae59dd25d5",
@@ -372,7 +372,9 @@
     "ee32741c4921",
     "ae69598c6417",
     "a32860e51624",
-    "275a5f89b0a8"
+    "275a5f89b0a8",
+    "6ecf5b29375b",
+    "b07c842ac966"
    ]
   },
   "https://github.com/addyosmani/agent-skills/releases.atom": {
@@ -397,7 +399,7 @@
    ]
   },
   "https://github.com/anthropics/claude-code/releases.atom": {
-   "newest": "2026-12-17T18:35:15Z",
+   "newest": "2026-12-18T20:34:55Z",
    "seen": [
     "e630e4025c88",
     "b0ee8db96d1f",
@@ -451,7 +453,8 @@
     "ec8b4b9ef15f",
     "52fdc557eeac",
     "0c7d317f6657",
-    "094dcfd5072c"
+    "094dcfd5072c",
+    "61bd75925466"
    ]
   },
   "https://github.com/anthropics/skills/commits/main.atom": {
@@ -617,7 +620,7 @@
    ]
   },
   "https://github.com/mksglu/context-mode/releases.atom": {
-   "newest": "2026-12-16T12:58:57Z",
+   "newest": "2026-12-18T22:09:26Z",
    "seen": [
     "483f70c33d9f",
     "e4d393f360f4",
@@ -704,7 +707,8 @@
     "d82d71d5f749",
     "fdfe597801cd",
     "767ab70e2a4f",
-    "ea330fc3396e"
+    "ea330fc3396e",
+    "8844a65a7bdf"
    ]
   },
   "https://github.com/ollama/ollama/releases.atom": {
@@ -819,7 +823,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "888f01bd127d",
     "b668b2762446",
     "07f8b746a0c6",
     "18acf3102425",
@@ -1018,11 +1021,12 @@
     "fc1e4725277f",
     "489492309531",
     "37570dfb5e13",
-    "3febe4d0fae6"
+    "3febe4d0fae6",
+    "5680b7c586d1"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-16T22:57:13Z",
+   "newest": "2026-12-18T23:31:26Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1124,15 +1128,14 @@
     "4ceb2a7d921f",
     "3e12d6b453c9",
     "d609986c1f9b",
-    "ab2bc4cbfa09"
+    "ab2bc4cbfa09",
+    "a1f579059842",
+    "ca7eb9a73ebb"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-18T18:06:01Z",
+   "newest": "2026-12-18T18:20:59Z",
    "seen": [
-    "b412658ba9a3",
-    "aaafc09970e0",
-    "92380a48a7b7",
     "84658a3de5ff",
     "5bdd004ee30d",
     "928cf9943fc3",
@@ -1329,7 +1332,10 @@
     "182d683ae755",
     "51cb455dc973",
     "167995ce7251",
-    "b7d08cefe9ff"
+    "b7d08cefe9ff",
+    "6f878a2664d1",
+    "4d38e709cebc",
+    "611d3ba80295"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -1524,11 +1530,8 @@
    ]
   },
   "https://openai.com/news/rss.xml": {
-   "newest": "2026-12-18T08:00:00Z",
+   "newest": "2026-12-18T11:30:00Z",
    "seen": [
-    "9964af802e9c",
-    "47b9255d8fa0",
-    "342677ae7ead",
     "60ef2af305e7",
     "0ca1450969b5",
     "04e9dc3828b5",
@@ -1725,7 +1728,10 @@
     "7379159793ef",
     "73dd2a7b8870",
     "3aeade938fba",
-    "d7e1ba763c15"
+    "d7e1ba763c15",
+    "d0c14dbf5a76",
+    "d89c0cd582d7",
+    "7937d54a3be5"
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
@@ -2344,12 +2350,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-18T15:00:10Z",
+   "newest": "2026-12-18T22:41:27Z",
    "seen": [
-    "42756c94ced7",
-    "1c0fdc3979bb",
-    "e0bf93ab8a32",
-    "15e93fc59e91",
     "05f4c13650df",
     "34ba075e7282",
     "30a43f231a87",
@@ -2545,7 +2547,11 @@
     "3a41d3cb0e15",
     "f23de44869f1",
     "6536eaddc32d",
-    "21ab7510fabb"
+    "21ab7510fabb",
+    "80944e86e423",
+    "8e65929329f3",
+    "96d4e41f6a10",
+    "f2bf7c7ca86f"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
@@ -2590,10 +2596,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-18T13:00:03Z",
+   "newest": "2026-12-18T23:04:08Z",
    "seen": [
-    "380a952a0f9f",
-    "a8c61af1c86f",
     "10cf480e8f45",
     "7c9c62395129",
     "ced44165af2e",
@@ -2791,7 +2795,9 @@
     "fa0a18ecb95f",
     "3cf9cb1810b9",
     "5c53d11d85e4",
-    "bfd6247e40e4"
+    "bfd6247e40e4",
+    "c55c022a0c27",
+    "d164c520b7a1"
    ]
   }
  }
