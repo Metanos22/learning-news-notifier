@@ -341,7 +341,7 @@
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
-   "newest": "2026-12-19T00:04:12Z",
+   "newest": "2026-12-19T11:42:05Z",
    "seen": [
     "5af1b62e192c",
     "c1ae59dd25d5",
@@ -374,7 +374,8 @@
     "a32860e51624",
     "275a5f89b0a8",
     "6ecf5b29375b",
-    "b07c842ac966"
+    "b07c842ac966",
+    "e17915f32a3d"
    ]
   },
   "https://github.com/addyosmani/agent-skills/releases.atom": {
@@ -712,7 +713,7 @@
    ]
   },
   "https://github.com/ollama/ollama/releases.atom": {
-   "newest": "2026-12-18T06:35:52Z",
+   "newest": "2026-12-19T09:09:59Z",
    "seen": [
     "8cb56d93255a",
     "ea4ec1f2b6c3",
@@ -759,7 +760,8 @@
     "cefed83915ed",
     "478e5160ef7e",
     "169ca00e69d9",
-    "db2ee37f5222"
+    "db2ee37f5222",
+    "b479b2452584"
    ]
   },
   "https://github.com/open-webui/open-webui/releases.atom": {
@@ -823,8 +825,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "cc0c549a8ac5",
-    "436949b8b546",
     "6995b974676a",
     "2635c8fb78c6",
     "2e809bbeb26e",
@@ -1022,7 +1022,9 @@
     "5680b7c586d1",
     "5257f74bad56",
     "46425250fe2b",
-    "abbf968ec749"
+    "abbf968ec749",
+    "2f8d3a4e6648",
+    "86e3a192c098"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
@@ -1134,16 +1136,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-19T01:45:19Z",
+   "newest": "2026-12-19T08:04:59Z",
    "seen": [
-    "a768eb996391",
-    "fb336b8fa2fa",
-    "8f12ca9df6ca",
-    "4b309151455b",
-    "b04fcf38d725",
-    "8a0cccad0034",
-    "63d46f0070fe",
-    "3bddad133de4",
     "37657893298e",
     "55fac117db08",
     "6f14212c3275",
@@ -1335,7 +1329,15 @@
     "e095abf2b660",
     "7c0bd8c68906",
     "f6da055b78f2",
-    "9b18947e7ed4"
+    "9b18947e7ed4",
+    "ca1b7a153178",
+    "07bbdabb31f0",
+    "d11f4cabaff5",
+    "599d8f7b5790",
+    "bb9c540c440a",
+    "550f5b152a1e",
+    "4a8f50f11150",
+    "1dfcfc69a695"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -2596,10 +2598,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-18T23:04:08Z",
+   "newest": "2026-12-19T14:00:00Z",
    "seen": [
-    "10cf480e8f45",
-    "7c9c62395129",
     "ced44165af2e",
     "84c8f7e4f43b",
     "fb04c27b0849",
@@ -2797,7 +2797,9 @@
     "5c53d11d85e4",
     "bfd6247e40e4",
     "c55c022a0c27",
-    "d164c520b7a1"
+    "d164c520b7a1",
+    "9513f2c7424e",
+    "4813eabb4aca"
    ]
   }
  }
