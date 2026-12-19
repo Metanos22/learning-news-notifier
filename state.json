@@ -83,11 +83,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-18T17:45:31Z",
+   "newest": "2026-12-19T07:23:54Z",
    "seen": [
-    "a0a25e5ec068",
-    "06ddd1a68807",
-    "9436fc5b47f7",
     "bb2aa84be511",
     "bb2efaa9d0e6",
     "0c4445d4ccaf",
@@ -284,7 +281,10 @@
     "12db1dfe5357",
     "3ae866dfddc0",
     "76687b0fff96",
-    "3f7cfb7c7d37"
+    "3f7cfb7c7d37",
+    "fb7a1aeafc60",
+    "2bccd7938749",
+    "a325a7c33da2"
    ]
   },
   "https://github.blog/feed/": {
@@ -823,9 +823,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "b668b2762446",
-    "07f8b746a0c6",
-    "18acf3102425",
     "cc0c549a8ac5",
     "436949b8b546",
     "6995b974676a",
@@ -1022,7 +1019,10 @@
     "489492309531",
     "37570dfb5e13",
     "3febe4d0fae6",
-    "5680b7c586d1"
+    "5680b7c586d1",
+    "5257f74bad56",
+    "46425250fe2b",
+    "abbf968ec749"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
@@ -1134,13 +1134,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-18T18:20:59Z",
+   "newest": "2026-12-19T01:45:19Z",
    "seen": [
-    "84658a3de5ff",
-    "5bdd004ee30d",
-    "928cf9943fc3",
-    "90542295fdee",
-    "28ee8abcb75d",
     "a768eb996391",
     "fb336b8fa2fa",
     "8f12ca9df6ca",
@@ -1335,7 +1330,12 @@
     "b7d08cefe9ff",
     "6f878a2664d1",
     "4d38e709cebc",
-    "611d3ba80295"
+    "611d3ba80295",
+    "33820c3adcaf",
+    "e095abf2b660",
+    "7c0bd8c68906",
+    "f6da055b78f2",
+    "9b18947e7ed4"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -1532,7 +1532,6 @@
   "https://openai.com/news/rss.xml": {
    "newest": "2026-12-18T11:30:00Z",
    "seen": [
-    "60ef2af305e7",
     "0ca1450969b5",
     "04e9dc3828b5",
     "ad4e14640e35",
@@ -1731,7 +1730,8 @@
     "d7e1ba763c15",
     "d0c14dbf5a76",
     "d89c0cd582d7",
-    "7937d54a3be5"
+    "7937d54a3be5",
+    "82e2ef08ecd1"
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
