@@ -827,9 +827,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "d9bada907814",
-    "7a7cf774dd8b",
-    "ebeee769152e",
     "019821ba0bf6",
     "42d5a08fc170",
     "cc0ff7086fa5",
@@ -1026,7 +1023,10 @@
     "21cd51250315",
     "2aaf5ef3109c",
     "c87e411e41a4",
-    "3462cba2adec"
+    "3462cba2adec",
+    "04021add1f51",
+    "168a509d0559",
+    "65b2c4ec111d"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
@@ -1143,14 +1143,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-20T02:44:21Z",
+   "newest": "2026-12-20T16:41:00Z",
    "seen": [
-    "dd86a6a5b898",
-    "b96e422a3085",
-    "34aa96394256",
-    "5b81b8886a9a",
-    "d9c8d41f598e",
-    "6517741cb889",
     "0e5f1aa4daa7",
     "2807e9f738d6",
     "0a9970301916",
@@ -1344,7 +1338,13 @@
     "366f7f23acdd",
     "74d7f0715e69",
     "9f2b27f4fe95",
-    "201dd7b80e57"
+    "201dd7b80e57",
+    "0f6a87484e12",
+    "bbf5877c9e24",
+    "d8bb5bc31996",
+    "a5b5be6da345",
+    "9f36cf31ef72",
+    "6b9a79c38c89"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -2359,9 +2359,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-19T15:26:32Z",
+   "newest": "2026-12-20T15:26:44Z",
    "seen": [
-    "30a43f231a87",
     "7b714952d08e",
     "814d32c90295",
     "96edb4ed0f1c",
@@ -2560,7 +2559,8 @@
     "96d4e41f6a10",
     "f2bf7c7ca86f",
     "dd53c142f6d7",
-    "f595eb2636fc"
+    "f595eb2636fc",
+    "4c1e91f01a2e"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
@@ -2605,9 +2605,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-19T15:00:00Z",
+   "newest": "2026-12-20T11:59:15Z",
    "seen": [
-    "84c8f7e4f43b",
     "fb04c27b0849",
     "db0e9ebd5cbc",
     "c6dda91ffa5b",
@@ -2806,7 +2805,8 @@
     "d164c520b7a1",
     "9513f2c7424e",
     "4813eabb4aca",
-    "f6dd18d9db36"
+    "f6dd18d9db36",
+    "cf54328c68c5"
    ]
   }
  }
