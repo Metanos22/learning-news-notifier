@@ -827,8 +827,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "c65269f527ba",
-    "e86476d760f0",
     "d9bada907814",
     "7a7cf774dd8b",
     "ebeee769152e",
@@ -1026,11 +1024,13 @@
     "e16edde4a9fc",
     "72126a6091b1",
     "21cd51250315",
-    "2aaf5ef3109c"
+    "2aaf5ef3109c",
+    "c87e411e41a4",
+    "3462cba2adec"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-19T20:24:48Z",
+   "newest": "2026-12-20T06:02:22Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1135,17 +1135,16 @@
     "ab2bc4cbfa09",
     "a1f579059842",
     "ca7eb9a73ebb",
-    "89afde1a77f1"
+    "89afde1a77f1",
+    "b67e7bd1336d",
+    "2cc46d5d0c3c",
+    "812e8b304eb0",
+    "3b22f57562b5"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-19T19:18:21Z",
+   "newest": "2026-12-20T02:44:21Z",
    "seen": [
-    "9ea23fccb9d8",
-    "2b69d58af956",
-    "6f67ef1575b2",
-    "fad16534a322",
-    "38ab4557bb30",
     "dd86a6a5b898",
     "b96e422a3085",
     "34aa96394256",
@@ -1340,7 +1339,12 @@
     "863ce4ca3706",
     "cfdb977b95f7",
     "dbac23fc743d",
-    "d28a5b66f5ed"
+    "d28a5b66f5ed",
+    "419c68fb93d4",
+    "366f7f23acdd",
+    "74d7f0715e69",
+    "9f2b27f4fe95",
+    "201dd7b80e57"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
