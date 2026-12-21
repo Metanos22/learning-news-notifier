@@ -1030,7 +1030,7 @@
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-20T06:02:22Z",
+   "newest": "2026-12-20T23:15:00Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1139,15 +1139,13 @@
     "b67e7bd1336d",
     "2cc46d5d0c3c",
     "812e8b304eb0",
-    "3b22f57562b5"
+    "3b22f57562b5",
+    "ddb129cfb777"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-20T16:41:00Z",
+   "newest": "2026-12-20T19:52:05Z",
    "seen": [
-    "0e5f1aa4daa7",
-    "2807e9f738d6",
-    "0a9970301916",
     "f627502fa13f",
     "2782d6070aa7",
     "65a482b3f83f",
@@ -1344,7 +1342,10 @@
     "d8bb5bc31996",
     "a5b5be6da345",
     "9f36cf31ef72",
-    "6b9a79c38c89"
+    "6b9a79c38c89",
+    "9dd8dd2ce55c",
+    "ea9b65c77c6b",
+    "449fd46f6aec"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
