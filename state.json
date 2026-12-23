@@ -84,18 +84,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-23T08:21:46Z",
+   "newest": "2026-12-23T16:50:51Z",
    "seen": [
-    "bdba96d745bb",
-    "99bc87f8212c",
-    "415efee3262b",
-    "4895aa5a5bc0",
-    "f01224df1f54",
-    "ed56aac972a3",
-    "3d5994da4325",
-    "53c93a9854fb",
-    "1a7aa26c3e91",
-    "f4a18e057393",
     "b831fe007cf6",
     "159ce0fc46d8",
     "caa96ee1b481",
@@ -285,7 +275,17 @@
     "4e3d83064b28",
     "b0131a4859cc",
     "d99de7097230",
-    "e5428efaa32f"
+    "e5428efaa32f",
+    "a6a7ee3ff325",
+    "519f96845a14",
+    "08dce0da6b43",
+    "f8548b41fbc0",
+    "56c3806de4bc",
+    "09d44830e466",
+    "f53af1ab990d",
+    "def381b68415",
+    "280c9be8135b",
+    "8c199f247f37"
    ]
   },
   "https://github.blog/feed/": {
@@ -1162,12 +1162,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-23T01:42:43Z",
+   "newest": "2026-12-23T17:13:48Z",
    "seen": [
-    "54b755818fe2",
-    "354fa7d22849",
-    "628692293b61",
-    "86eb71a1d8c1",
     "067366d28532",
     "f0ec4ba92d63",
     "3d3d412c438f",
@@ -1363,7 +1359,11 @@
     "202ac6969810",
     "c8a7d8f415e8",
     "1f2a872a86ba",
-    "275c9b3401db"
+    "275c9b3401db",
+    "74091e3b121a",
+    "624ef541b093",
+    "78e6d19a1827",
+    "05986c1febf5"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -1561,9 +1561,8 @@
    ]
   },
   "https://openai.com/news/rss.xml": {
-   "newest": "2026-12-22T19:00:00Z",
+   "newest": "2026-12-23T00:00:00Z",
    "seen": [
-    "90995f7dbc9c",
     "ffc748cb8d88",
     "2f3282e48314",
     "7d10f0ddfecf",
@@ -1762,7 +1761,8 @@
     "1c9692f31592",
     "28d968d7b7b0",
     "c0efd3bb69fc",
-    "aeb6ccc70b9b"
+    "aeb6ccc70b9b",
+    "47c8b3394061"
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
@@ -2381,15 +2381,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-23T08:30:49Z",
+   "newest": "2026-12-23T20:19:22Z",
    "seen": [
-    "54d68ac6d42f",
-    "cdfa4e86dec1",
-    "f39a9aa894ea",
-    "29001f8b8f49",
-    "bb161343e765",
-    "574375ba0b11",
-    "61209818faef",
     "ffb1310ae17e",
     "e7cc222a91a1",
     "45b0dd984ab1",
@@ -2582,11 +2575,18 @@
     "2011bb0ebc6d",
     "084bd074643d",
     "51f151ad4a65",
-    "3645aa37409d"
+    "3645aa37409d",
+    "d4b7e7c996af",
+    "6a2f2ad436db",
+    "b818d4dd1419",
+    "df3144809d9f",
+    "eddce57f8f85",
+    "c14f20ea4642",
+    "32a326985973"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
-   "newest": "2026-12-21T16:25:56Z",
+   "newest": "2026-12-23T15:18:59Z",
    "seen": [
     "21028eea3cf4",
     "47af22fffb9c",
@@ -2624,18 +2624,13 @@
     "18bdefb9bd07",
     "dc85917fe565",
     "b055b803ad3d",
-    "96f84e3aae9e"
+    "96f84e3aae9e",
+    "ee44fd70204a"
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-22T22:54:35Z",
+   "newest": "2026-12-23T16:07:21Z",
    "seen": [
-    "cc785fdaffd5",
-    "5d3764f6ae26",
-    "6a4074486515",
-    "7de54e51b559",
-    "5a8fd522dc2e",
-    "8aca57cac804",
     "fbdf324f447d",
     "d197d130a8e7",
     "ca2c5b01207c",
@@ -2829,7 +2824,13 @@
     "20f286733ff8",
     "49f22d4ffc2a",
     "45142d93ebab",
-    "84d5c7b2e777"
+    "84d5c7b2e777",
+    "f9ee5e0fe30a",
+    "2e76ec9591d0",
+    "bd073c3e544a",
+    "69338d7d6361",
+    "d000532800cf",
+    "1a98dd909f34"
    ]
   }
  }
