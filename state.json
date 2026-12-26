@@ -84,9 +84,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-25T18:28:52Z",
+   "newest": "2026-12-25T22:10:54Z",
    "seen": [
-    "c91957f1152d",
     "72366b3fa03c",
     "3a51881186ac",
     "dcf404bafbf0",
@@ -285,7 +284,8 @@
     "ae09608f5ff7",
     "e0673355fb32",
     "89c144aa7398",
-    "e24ba72ff7ed"
+    "e24ba72ff7ed",
+    "c160a64b505c"
    ]
   },
   "https://github.blog/feed/": {
@@ -1049,7 +1049,7 @@
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-25T20:12:09Z",
+   "newest": "2026-12-25T21:58:09Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1170,13 +1170,13 @@
     "dcb3db0716ea",
     "1494da804fc9",
     "1313b6a7efba",
-    "90097a91f8e4"
+    "90097a91f8e4",
+    "5deea5666fd1"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-25T14:59:10Z",
+   "newest": "2026-12-25T18:01:56Z",
    "seen": [
-    "90f7a046fdbd",
     "c512eaf1776a",
     "ad455f67616d",
     "ed3614c552ea",
@@ -1375,7 +1375,8 @@
     "b8b16edd19e2",
     "c8315675716d",
     "2107804b802a",
-    "fbcd1a89d675"
+    "fbcd1a89d675",
+    "7c6e87170edf"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
