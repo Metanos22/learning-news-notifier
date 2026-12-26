@@ -84,10 +84,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-25T22:10:54Z",
+   "newest": "2026-12-26T08:47:44Z",
    "seen": [
-    "72366b3fa03c",
-    "3a51881186ac",
     "dcf404bafbf0",
     "8448104dc2b8",
     "4eefd27f1967",
@@ -285,7 +283,9 @@
     "e0673355fb32",
     "89c144aa7398",
     "e24ba72ff7ed",
-    "c160a64b505c"
+    "c160a64b505c",
+    "90da9cebf1c7",
+    "b9394972bca7"
    ]
   },
   "https://github.blog/feed/": {
@@ -1175,13 +1175,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-25T18:01:56Z",
+   "newest": "2026-12-25T21:29:57Z",
    "seen": [
-    "c512eaf1776a",
-    "ad455f67616d",
-    "ed3614c552ea",
-    "ead94d877a06",
-    "f95550a8814a",
     "f9dfe8b5d0d9",
     "c92335f1da01",
     "d1ace7e29ceb",
@@ -1376,7 +1371,12 @@
     "c8315675716d",
     "2107804b802a",
     "fbcd1a89d675",
-    "7c6e87170edf"
+    "7c6e87170edf",
+    "4f2ac1f04158",
+    "07e5ad64dfd2",
+    "b10eee39ed43",
+    "097ef5135b4c",
+    "0d17673a98bf"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
