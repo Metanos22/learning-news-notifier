@@ -1,7 +1,7 @@
 {
  "feeds": {
   "https://deepmind.google/blog/rss.xml": {
-   "newest": "2026-12-22T14:02:46Z",
+   "newest": "2026-12-27T14:50:31Z",
    "seen": [
     "ce11f0ad142d",
     "548bdf100a67",
@@ -80,7 +80,8 @@
     "c89a305ded37",
     "486cd75f8f63",
     "1b0d3f6ab7d7",
-    "f3e7113f70ed"
+    "f3e7113f70ed",
+    "7ae5d5093d75"
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
@@ -345,7 +346,7 @@
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
-   "newest": "2026-12-27T09:01:30Z",
+   "newest": "2026-12-27T12:49:08Z",
    "seen": [
     "5af1b62e192c",
     "c1ae59dd25d5",
@@ -383,7 +384,8 @@
     "7babca09bc86",
     "1b6ecf5d8d6f",
     "b18b74db902c",
-    "dcda611e1f0d"
+    "dcda611e1f0d",
+    "78218427b112"
    ]
   },
   "https://github.com/addyosmani/agent-skills/releases.atom": {
@@ -849,7 +851,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "2a454d05cf6e",
     "3b6fd3bf4436",
     "ae8660c785be",
     "d7a216f68e5a",
@@ -1048,7 +1049,8 @@
     "4d8a051c9cb5",
     "cb9c85029a3e",
     "b5e97fa1f1f5",
-    "da74ccecab5e"
+    "da74ccecab5e",
+    "8530eab0dc44"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
@@ -1180,11 +1182,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-26T20:01:22Z",
+   "newest": "2026-12-27T11:10:56Z",
    "seen": [
-    "7879e0a3d354",
-    "56a49036109c",
-    "1f2a3d02144c",
     "24f66e3175bd",
     "7b9f7fa4fab2",
     "36c0ececb563",
@@ -1381,7 +1380,10 @@
     "94f8deb1c089",
     "a21f3dff322d",
     "47eaa26f1b1c",
-    "1136bf0a4bae"
+    "1136bf0a4bae",
+    "fc5d62755c7a",
+    "1fa250b55f99",
+    "d691ce3af334"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -2399,10 +2401,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-26T16:49:38Z",
+   "newest": "2026-12-27T16:40:59Z",
    "seen": [
-    "40686c8f4e18",
-    "eec77e5451bc",
     "9527c27fd7ec",
     "57a9850fb89b",
     "a496ac4bfbd0",
@@ -2600,7 +2600,9 @@
     "4a3ad37d1c0f",
     "a4d4eb392296",
     "17a9de14ad22",
-    "ada30f1d438a"
+    "ada30f1d438a",
+    "5b681e89c940",
+    "7159ae83f9f0"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
