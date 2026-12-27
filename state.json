@@ -345,7 +345,7 @@
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
-   "newest": "2026-12-26T21:48:35Z",
+   "newest": "2026-12-27T09:01:30Z",
    "seen": [
     "5af1b62e192c",
     "c1ae59dd25d5",
@@ -381,7 +381,9 @@
     "b07c842ac966",
     "e17915f32a3d",
     "7babca09bc86",
-    "1b6ecf5d8d6f"
+    "1b6ecf5d8d6f",
+    "b18b74db902c",
+    "dcda611e1f0d"
    ]
   },
   "https://github.com/addyosmani/agent-skills/releases.atom": {
@@ -1050,7 +1052,7 @@
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-26T15:36:48Z",
+   "newest": "2026-12-27T05:07:56Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1173,16 +1175,13 @@
     "1313b6a7efba",
     "90097a91f8e4",
     "5deea5666fd1",
-    "ec7bef1c2e60"
+    "ec7bef1c2e60",
+    "ded42f6e5497"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-26T16:19:19Z",
+   "newest": "2026-12-26T20:01:22Z",
    "seen": [
-    "d60e65dc9f32",
-    "943ae3b21ef4",
-    "7b6e09c70ecb",
-    "0fa09bcd9ae5",
     "7879e0a3d354",
     "56a49036109c",
     "1f2a3d02144c",
@@ -1378,7 +1377,11 @@
     "76ae0a6247fe",
     "292732d35653",
     "cf6c0c7e0c0b",
-    "de395cafda9e"
+    "de395cafda9e",
+    "94f8deb1c089",
+    "a21f3dff322d",
+    "47eaa26f1b1c",
+    "1136bf0a4bae"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
