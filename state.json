@@ -85,13 +85,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-26T08:47:44Z",
+   "newest": "2026-12-28T05:46:55Z",
    "seen": [
-    "dcf404bafbf0",
-    "8448104dc2b8",
-    "4eefd27f1967",
-    "be3ee2adc242",
-    "a3ec891cb2cd",
     "7713251e8a62",
     "1390fd428f67",
     "443d24a5841d",
@@ -286,7 +281,12 @@
     "e24ba72ff7ed",
     "c160a64b505c",
     "90da9cebf1c7",
-    "b9394972bca7"
+    "b9394972bca7",
+    "1535b36aa7ac",
+    "e0e651f89c24",
+    "28c1c0e3862a",
+    "b8ecf05da1d9",
+    "ebbd21dbb85f"
    ]
   },
   "https://github.blog/feed/": {
@@ -852,7 +852,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "3b6fd3bf4436",
     "ae8660c785be",
     "d7a216f68e5a",
     "27b01b284e50",
@@ -1051,11 +1050,12 @@
     "cb9c85029a3e",
     "b5e97fa1f1f5",
     "da74ccecab5e",
-    "8530eab0dc44"
+    "8530eab0dc44",
+    "3cb30e33c4e7"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-27T05:07:56Z",
+   "newest": "2026-12-28T05:51:40Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1179,16 +1179,14 @@
     "90097a91f8e4",
     "5deea5666fd1",
     "ec7bef1c2e60",
-    "ded42f6e5497"
+    "ded42f6e5497",
+    "e59a035f7f1b",
+    "be7375fa3738"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-27T16:51:00Z",
+   "newest": "2026-12-28T07:38:47Z",
    "seen": [
-    "8d4a79ce756e",
-    "82aaee899c5a",
-    "cc15fd0618eb",
-    "33a69a5dbefc",
     "05c34e7e8cea",
     "8535d002f4d2",
     "5653004e0cdc",
@@ -1384,7 +1382,11 @@
     "9d7fdc967db4",
     "03c0787ac9b7",
     "528a50b0975c",
-    "11dd2066e082"
+    "11dd2066e082",
+    "ea68dbb66437",
+    "7fb0de94be49",
+    "fe3fb55e3be5",
+    "d026d5f2b16f"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
