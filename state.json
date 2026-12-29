@@ -85,15 +85,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2026-12-29T07:50:25Z",
+   "newest": "2026-12-29T16:11:48Z",
    "seen": [
-    "00eb51171ea8",
-    "f826bc33c8c8",
-    "d90d73473f8a",
-    "2ce1bfce29ed",
-    "2bfe74fb19d5",
-    "6b07480ef2f1",
-    "ee7a72690946",
     "7609e1ac9654",
     "a1ce6eda0fee",
     "bf5b1116b5d1",
@@ -286,11 +279,18 @@
     "94b0dd7a8d64",
     "c9f91b395dcc",
     "e81137fbc70d",
-    "10b019e7896d"
+    "10b019e7896d",
+    "5c20871dabb9",
+    "4370c708615b",
+    "eae6832c990f",
+    "bed8313f9c32",
+    "42c3c152ce0f",
+    "c8ea47fc7227",
+    "248e80a20b90"
    ]
   },
   "https://github.blog/feed/": {
-   "newest": "2026-12-28T16:00:00Z",
+   "newest": "2026-12-29T16:00:00Z",
    "seen": [
     "1515a8a30657",
     "3902c431970b",
@@ -343,7 +343,8 @@
     "97a170f07505",
     "2451a0c15613",
     "bc506cf97652",
-    "55fc487bf394"
+    "55fc487bf394",
+    "67a8f485f0b6"
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
@@ -855,16 +856,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "a088dc53bf2b",
-    "41c38eca4d1e",
-    "f3d0aa956e88",
-    "c8bbf53cde72",
-    "ff309076b471",
-    "c39782b1aaa4",
-    "5a4c8f60eb5f",
-    "687ac6edcbee",
-    "952d1961d95c",
-    "cab40295b823",
     "aa46ff2cf93f",
     "b083e0ec6f9e",
     "f1bab12be655",
@@ -1054,11 +1045,21 @@
     "cee4f58d6c4c",
     "498345bce061",
     "f48eff1495d7",
-    "c51f5899abcb"
+    "c51f5899abcb",
+    "0aeca79a4dea",
+    "11d7313c121e",
+    "7ed2d64e7122",
+    "2cb5e278c338",
+    "af53d738cfee",
+    "c8c312591b7f",
+    "b87c2460c39e",
+    "9ec593d7946c",
+    "dde645022e85",
+    "2d70677fb8cb"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
-   "newest": "2026-12-29T05:58:46Z",
+   "newest": "2026-12-29T17:42:51Z",
    "seen": [
     "044ac23edd43",
     "33cbd398046b",
@@ -1185,18 +1186,14 @@
     "ded42f6e5497",
     "e59a035f7f1b",
     "be7375fa3738",
-    "1691e437257c"
+    "1691e437257c",
+    "91436b95b7a9",
+    "980bce7ac5c2"
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2026-12-29T01:30:04Z",
+   "newest": "2026-12-29T18:35:08Z",
    "seen": [
-    "5e8f795bc6cf",
-    "2655047f01a4",
-    "f44a15c2892c",
-    "490d321df0e6",
-    "7f76f28182d1",
-    "490421641559",
     "fb6d7a0069eb",
     "b0864f3f4110",
     "15c997fce3c6",
@@ -1390,7 +1387,13 @@
     "7a21c8d83909",
     "8ec8103106fa",
     "30bae892d399",
-    "05588ed2aa40"
+    "05588ed2aa40",
+    "6da0681b0457",
+    "7111c2fe8b30",
+    "1e26de6ee6b8",
+    "10fa328c2027",
+    "4a26fecbd58a",
+    "6344d32fa779"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -2408,15 +2411,8 @@
    ]
   },
   "https://www.bleepingcomputer.com/feed/": {
-   "newest": "2026-12-29T09:16:32Z",
+   "newest": "2026-12-29T20:36:45Z",
    "seen": [
-    "63552b4885e7",
-    "aee3105fdb0a",
-    "47ce23f970db",
-    "13f39e10910a",
-    "9f890f579048",
-    "7545287f0d70",
-    "8d874a183ff4",
     "c7c62d4ce62d",
     "924e41f241bd",
     "e4c28b463b9e",
@@ -2609,7 +2605,14 @@
     "4d67993bdc1e",
     "d98d15f21a0a",
     "524da6f3b0aa",
-    "1f8a48d3aba0"
+    "1f8a48d3aba0",
+    "e710ebdcd30a",
+    "d7c09a614568",
+    "aa26a47e86b0",
+    "3cefd144deb0",
+    "739dd3f2351d",
+    "26f6f61eeabc",
+    "d93ab8ba10c8"
    ]
   },
   "https://www.quantamagazine.org/feed/": {
@@ -2656,12 +2659,8 @@
    ]
   },
   "https://www.theverge.com/rss/ai-artificial-intelligence/index.xml": {
-   "newest": "2026-12-28T15:13:10Z",
+   "newest": "2026-12-29T13:57:14Z",
    "seen": [
-    "cd63ea37174f",
-    "3d2333bcfd69",
-    "a808139ad8e0",
-    "3d2c7f7c4e5f",
     "d146097754ce",
     "d78e8f7519d0",
     "45c7fe61e5d2",
@@ -2857,7 +2856,11 @@
     "2cd55fdeb3c0",
     "854741affb6f",
     "6ab336e110f3",
-    "bd6ac88aebab"
+    "bd6ac88aebab",
+    "93ab5ff605d9",
+    "fad13cb69c0a",
+    "eb8537b86e65",
+    "9672a0fff092"
    ]
   }
  }
