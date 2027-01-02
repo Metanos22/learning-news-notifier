@@ -85,9 +85,8 @@
    ]
   },
   "https://feeds.feedburner.com/TheHackersNews": {
-   "newest": "2027-01-01T11:30:00Z",
+   "newest": "2027-01-02T01:52:58Z",
    "seen": [
-    "a4097a314387",
     "7553aa309634",
     "2da8441cf1ff",
     "2e324e0132d8",
@@ -286,7 +285,8 @@
     "e11e4fb4ad53",
     "0897eed15c39",
     "90eb99858eda",
-    "7eb745acd846"
+    "7eb745acd846",
+    "6f107b622ae4"
    ]
   },
   "https://github.blog/feed/": {
@@ -349,7 +349,7 @@
    ]
   },
   "https://github.com/OthmanAdi/planning-with-files/releases.atom": {
-   "newest": "2026-12-31T16:34:40Z",
+   "newest": "2027-01-02T05:07:20Z",
    "seen": [
     "5af1b62e192c",
     "c1ae59dd25d5",
@@ -393,7 +393,8 @@
     "c7c368d2faba",
     "51f4b247e050",
     "c270649338fc",
-    "a4d1a0d265b3"
+    "a4d1a0d265b3",
+    "417c8f5a4fa9"
    ]
   },
   "https://github.com/addyosmani/agent-skills/releases.atom": {
@@ -862,7 +863,6 @@
   "https://github.com/search?type=repositories&q=topic%3Aclaude-skills%20topic%3Aagent-skills%20topic%3Aclaude-code-plugin%20topic%3Aclaude-code-plugins%20topic%3Amcp-server": {
    "newest": null,
    "seen": [
-    "0c8f61285fec",
     "939095c83798",
     "6b2be2ffa013",
     "dcf790fb0adb",
@@ -1061,7 +1061,8 @@
     "8c2490e98c61",
     "e592e553b3f3",
     "ca466cc7f474",
-    "6a37decedd6f"
+    "6a37decedd6f",
+    "208f83666da7"
    ]
   },
   "https://github.com/thedotmack/claude-mem/releases.atom": {
@@ -1202,14 +1203,8 @@
    ]
   },
   "https://hnrss.org/frontpage?points=300": {
-   "newest": "2027-01-01T17:06:58Z",
+   "newest": "2027-01-02T02:42:33Z",
    "seen": [
-    "59a119721799",
-    "5305cc29dec7",
-    "2dca75d021ad",
-    "256e8c607669",
-    "fcdb51b1ee82",
-    "0cf8366ff0a9",
     "1059a1b0003d",
     "b7620fdf7a1b",
     "1bb213c46f7d",
@@ -1403,7 +1398,13 @@
     "2e6afd21b17f",
     "525df17866b6",
     "c4d6113ddf68",
-    "b28bb47515f3"
+    "b28bb47515f3",
+    "0cd76b46ab14",
+    "7bbada9bff03",
+    "eaa449a933f3",
+    "cf0de158900a",
+    "b60ebc7a8af2",
+    "b392e4ad4af3"
    ]
   },
   "https://huggingface.co/blog/feed.xml": {
@@ -1808,7 +1809,7 @@
    ]
   },
   "https://rss.arxiv.org/rss/cs.AI": {
-   "newest": "2027-01-01T05:00:00Z",
+   "newest": "2027-01-02T05:00:00Z",
    "seen": [
     "037a864627ee",
     "8be29a997379",
